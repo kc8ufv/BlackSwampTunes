@@ -12,45 +12,15 @@ FontSizes,(90,100,120,80,250)
 
 TuneFormat,(1,0,M,C,500,500,500,500,P,0,0)
 
-TuneTempo,86
-
-"Grand Old Flag",(T,L,0,0,Times New Roman,16,700,0,0,18,0,0,0)
+TuneTempo,100
 
 
 
 
-"after Geo M Cohan",(M,R,0,0,Times New Roman,14,400,0,0,18,0,0,0)
-
-
-"Black Swamp Pipes & Drums Military Set rev 8.19.19 MH",(F,R,0,0,Times New Roman,12,400,0,0,18,0,0,0)
+"Black Swamp Pipes & Drums Military Set rev 12/2026 MH",(F,R,0,0,Times New Roman,12,400,0,0,18,0,0,0)
 "",(F,L,0,0,Times New Roman,12,400,0,0,18,0,0,0)
 
-& sharpf sharpc C I! space	HAr_8 'ha Fl_16	space
-!	thrd D_4	gstd D_4	gg D_4		gg Br_8 LAl_8   
-! 	thrd D_8 	E_4  		C_8  		thrd D_4	gg Br_8 LAl_8   
-! 	thrd D_4	gg Br_8 LAl_8	thrd D_4	gg Br_8 LAl_8		
-! 	dbc C_2 	grp C_4		gg LAr_8 'la Bl_16	!t
 
-& sharpf sharpc 	gg C_4       	thrd D_4        dbe E_4 'e LA_8 
-! 	thrd D_4      	E_4		dbf F_2                   
-! 	gg Er_16 Fl_8 'f  		B_4   
-! 	gg Er_16 Fl_8 'f  		B_4   
-! 	dbe E_2 strla E_4     		      !I
-
-& sharpf sharpc  I! 	space	HAr_8 'ha Fl_16	space
-!	thrd D_4      	gstd D_4	gg D_4		gg Br_8 LAl_8   
-! 	thrd D_8 	E_4  		C_8		thrd D_4	gg Dr_8 Cl_8 
-! 	gg B_4		thrd Dr_8 Fl_8	dbha HA_4	strf HGr_8 Fl_8
-! 	dbe E_2		strla E_4	gg LA_4   	 !t
-
-
-
-& sharpf sharpc 	E_4 LA_4
-!	thrd D_4 'd 	gg	D_8		eg D_4  	F_4     
-! 	dbe E_4 'e 	D_8		gg E_4		gg LAr_8 dg LAl_8      
-! 	gg Br_8  ^ts Dl_8 Dl_8 ^te Bl_8 	thrd D_4	E_4     
-! 	thrd D_2	gstd D_4        
-!I
 
 "Marine Corps Hymn",(I,L,0,0,Times New Roman,16,700,0,0,18,0,0,0) 
 
