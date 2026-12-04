@@ -20,13 +20,13 @@ TuneTempo,66
 
 "Robert Mathieson",(M,R,0,0,Times New Roman,9,700,0,0,66,0,0,0)
 
-" Issue 2.0 Jan 24",(F,R,0,0,Times,12,600,0,0,34,0,0,0)
+" Rev Dec 2026  MH",(F,R,0,0,Times,12,600,0,0,34,0,0,0)
 
 "Black Swamp Pipes and Drums",(F,L,0,0,Times,12,600,0,0,34,0,0,0)
 
 
 & sharpf sharpc 4_4 I!'' 	gg LAr_8 'la   dg Cl_16 
-! ^ts dbe E_2   E_8 ^te  ag E_8 gg Fr_8 dbha HAl_8 
+! ^ts dbe E_2   E_8 ^te  ag E_8 gg Fr_8  HAl_8 
 ! Er_16 ^ts Cl_8 'c C_4 'c ^te  strlg  C_8  gg Dr_16 Cl_16 Bl_8 
 ! gg Cr_16 ^ts  El_8 'e E_4 'e ^te  ag E_8  gg Dr_8 'd  Bl_16 
 ! gg Cr_16 ^ts  LAl_8 'la LA_2 ^te  ''!I
@@ -34,19 +34,62 @@ TuneTempo,66
 & sharpf sharpc gg LAr_8 dg LAl_8 
 !  ^ts  gg F_2 Fr_8  ^te gg Fl_8 HGr_16 tg Fl_16 HGl_8 
 ! 3_4 tg Fr_16 ^ts Dl_8 'd D_2 ^te 
-! TuneTempo,44 3_8  gg Dr_8 Cl_8 Bl_8 
+! TuneTempo,24 3_8  gg Dr_8 Cl_8 Bl_8 
 !TuneTempo,66  4_4 gg Cr_16 ^ts El_8 'e E_4 'e ^te  ag E_8 gg Dr_8 'd  Bl_16 
 ! dg C_2 'c gg LAr_8 dg LAl_8 !t
 
 & sharpf sharpc 
  ^ts  gg  F_2   Fr_8  ^te gg Fl_8 HGr_16 tg Fl_16 HGl_8 
 ! 3_4 tg Fr_16 ^ts Dl_8 'd D_2 ^te 
-! TuneTempo,44 3_8  gg Dr_8 Cl_8 Bl_8 
+! TuneTempo,24 3_8  gg Dr_8 Cl_8 Bl_8 
 !TuneTempo,66  4_4 gg Cr_16 ^ts El_8 'e E_4 'e ^te  ag E_8 gg Dr_8 'd  Bl_16 
-! gg Cr_16 ^ts  LAl_8 'la LA_4 'la  ^te E_8 gg Fr_8 dbha HAl_8 !t 
+! gg Cr_16 ^ts  LAl_8 'la LA_4 'la  ^te E_8 gg Fr_8  HAl_8 !t 
 
 & sharpf sharpc 
  Er_16 ^ts Cl_8 'c C_4 'c  ^te strlg C_8  gg Dr_16 Cl_16 Bl_8
-!  gg Cr_16 ^ts El_8 'e E_4 'e  ^te ag E_8  gg Fr_8 dbha HAl_8
+!  gg Cr_16 ^ts El_8 'e E_4 'e  ^te ag E_8  gg Fr_8  HAl_8
 !  Er_16 ^ts Cl_8 'c C_4 'c  ^te strlg C_8 gg Dr_8 'd Bl_16 
 ! strlg LA_2 'la !I
+
+
+
+"Harmony",(I,L,0,0,Times New Roman Bold,18,400,0,0,18,0,0,0)
+
+
+& sharpf sharpc 4_4
+I!	gg LAr_8 'la dg Cl_16
+!	dbe E_2					^te Er_8 strlg El_8	gg Fr_8  HAl_8
+!	Er_16 Cl_8 'c		^tc C_4	'c	 strlg C_8	gg Dr_16 'f   Cl_16 Bl_8
+!	gg Cr_16 El_8 'e		^te E_4 'e		 strlg E_8	gg Dr_8 'd Bl_16
+!	gg Cr_16 ^ts  LAl_8 'la LA_2 'la ^te  !I			
+
+& sharpf sharpc 
+I!	gg LAr_8 'la dg Cl_16
+!	dbe E_2					^te Er_8 strlg El_8	gg Fr_8 dbha HAl_8
+!	Er_16 Cl_8 'c		^tc C_4 'c		 strlg C_8	gg Dr_16 Cl_16 Bl_8
+!	gg Cr_16 El_8 'e		^te E_4 'e		 strlg E_8	gg Fr_8 'd Dl_16
+!	E_2 'e  !I
+							
+& sharpf sharpc 	gg LAr_8 dg LAl_8
+!	gg D_2					^tf Dr_8 gg Dl_8		Er_16  Dl_16 El_8
+! 	3_4  gg  Dr_16 Fl_8 'f		^tf F_2	 ! TuneTempo,24 3_8 gg  Fr_8 El_8 Dl_8 
+! 	TuneTempo,66  4_4 gg Er_16  ^ts HAl_8 'ha	  HA_4 'ha	^te	gg HA_8  	Fr_8 'f Dl_16
+!	E_2 'e		gg LAr_8 dg LAl_8
+!t
+
+& sharpf sharpc 	
+!	gg D_2					^tf Dr_8 cg Dl_8		Er_16  Dl_16 El_8
+! 	3_4  gg  Dr_16 Fl_8 'f		^tf F_2	 ! TuneTempo,24 3_8 gg  Fr_8 El_8 Dl_8 
+! 	TuneTempo,66  4_4 gg Er_16   ^ts HAl_8 'ha		 HA_4 'ha	 ^te	gg HA_8  	Fr_8 'f Dl_16
+!	^ts E_4 'e	  E_4	strlg E_8 gg Fr_8  HAl_8
+!t
+
+& sharpf sharpc 
+	Er_16 ^ts Cl_8 'c C_4 'c ^te strlg  C_8  Dr_16 Cl_16 Bl_8
+! 	gg Cr_16   ^ts El_8 'e E_4 'e ^te   ag	E_8  gg Fr_8 HAl_8
+! 	gg Er_16  ^ts Cl_8 'c  C_4 'c  ^te  strlg C_8  gg  Dr_8 'd Bl_16
+!	dg C_2 'c
+!t
+
+
+
