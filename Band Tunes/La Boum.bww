@@ -37,37 +37,37 @@ TuneTempo,80
 ! ^ts gg B_2 B_4 Br_8 ^te   gg LAr_16 Bl_16      !t
 
 "LINE 2"
-&   grp ^ts C_4 Cr_8 ^te Br_16 LAl_16 gg  B_2
+&  sharpf sharpc grp ^ts C_4 Cr_8 ^te Br_16 LAl_16 gg  B_2
 !  thrd ^ts D_4 Dr_8 ^te gg Cl_8 ^ts grp C_4 Cr_8 ^te  gg LAr_16 Bl_16
 !  grp C_4 dg LA_4 ^ts grp B_4 Br_8 ^te strlg  LAl_8
 ! ^ts gg  LA_2 LA_4 ^te 'la ''!I  
 
 "LINE 3"
-&  gg LAr_16 Bl_16
+& sharpf sharpc gg LAr_16 Bl_16
 ! grp C_4 eg LA_4 ^ts thrd D_4 Dr_8 ^te Cr_16 Bl_16
 ! gg Cr_8  strlg ^ts LAl_8 LA_2 LAr_8 ^te gg Cr_16 Dl_16
 ! dbe E_4 brl LA_4 ^ts dbf F_4 Fr_8 ^te  El_8
 ! ^ts gg B_2 B_4 Br_8 ^te   gg Fr_16 HGl_16      !t
 
 "LINE 4"
-&  ^ts HA_4 HAr_8 ^te HGr_16 Fl_16  HG_4 E_4
+& sharpf sharpc ^ts HA_4 HAr_8 ^te HGr_16 Fl_16  HG_4 E_4
 ! ^ts gg F_4 Fr_8 ^te El_8 ag ^ts E_4 Er_8 ^te gg LAr_16 Bl_16 
 !  grp C_4 dg LA_4 ^ts grp B_4 Br_8 ^te strlg  LAl_8
 !  gg  LA_2 brl LA_4  'la  gg LAr_16 Bl_16 !I  
 
 "LINE 5"
-& grp C_4 eg LA_4 ^ts thrd D_4 Dr_8 ^te Cr_16 Bl_16
+& sharpf sharpc grp C_4 eg LA_4 ^ts thrd D_4 Dr_8 ^te Cr_16 Bl_16
 ! gg Cr_8  strlg ^ts LAl_8 LA_2 LAr_8 ^te gg Cr_16 Dl_16
 ! dbe E_4 brl LA_4 ^ts dbf F_4 Fr_8 ^te  El_8
 ! ^ts gg B_2 B_4 Br_8 ^te   gg Fr_16 HGl_16      !t
 
 "LINE 6"
-&  ^ts HA_4 HAr_8 ^te HGr_16 Fl_16  HG_4 E_4
+& sharpf sharpc ^ts HA_4 HAr_8 ^te HGr_16 Fl_16  HG_4 E_4
 !  gg F_4 HGr_8 HAl_8 hdbe Er_8 ^ts Cl_8 Cr_8 ^te gg LAr_16 Bl_16 
 !  grp C_4 eg LA_4 ^ts thrd D_4 Dr_8 ^te Cl_8
 !  gg ^ts B_2 B_4 Br_8 ^te  gg LAr_16 Bl_16 !I  
 
 "LINE 7"
-&  grp C_4  gg LA_8    ^ts grp C_8 Cr_8 ^te strlg LAl_8
+& sharpf sharpc grp C_4  gg LA_8    ^ts grp C_8 Cr_8 ^te strlg LAl_8
 !  gg LA_2  brl LA_2  !   space space space space space space space space space space space space !I
 
