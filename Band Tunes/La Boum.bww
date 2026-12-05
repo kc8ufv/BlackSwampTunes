@@ -68,6 +68,6 @@ TuneTempo,80
 !  gg ^ts B_2 B_4 Br_8 ^te  gg LAr_16 Bl_16 !I  
 
 "LINE 7"
-& sharpf sharpc grp C_4  gg LA_8    ^ts grp C_8 Cr_8 ^te strlg LAl_8
+& sharpf sharpc grp C_4  gg LA_4    ^ts grp B_4 Br_8 ^te strlg LAl_8
 !  gg LA_2  brl LA_2  !   space space space space space space space space space space space space !I
 

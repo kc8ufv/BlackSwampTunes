@@ -1,4 +1,4 @@
-Bagpipe Music Writer Gold:1.0
+Bagpipe Reader:1.0
 MIDINoteMappings,(55,57,59,60,62,64,65,67,69,57,59,61,62,64,66,67,69,71,56,58,60,61,63,65,66,68,70)
 FrequencyMappings,(392,440,494,523,587,659,699,784,880,440,494,554,587,659,740,784,880,988,415,466,523,554,622,699,740,831,932)
 InstrumentMappings,(71,71,46,34,1000,60,70)
@@ -11,6 +11,7 @@ TuneTempo,90
 "Retreat March",(Y,L,0,0,Calibri,12,400,0,0,18,0,0,0)
 "Robert Watt",(M,R,0,0,Calibri,12,400,0,0,18,0,0,0)
 "Black Swamp Pipes & Drums Dec 2026 MH",(F,R,0,0,Calibri,10,400,0,0,18,0,0,0)
+"90",(F,L,0,0,Times New Roman,11,400,0,0,18,0,0,0)
 
 & sharpf sharpc 3_4
 

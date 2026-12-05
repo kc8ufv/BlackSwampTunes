@@ -22,6 +22,11 @@ TuneFormat,(1,0,M,L,500,500,500,500,P,0,0)
 
 "",(F,R,0,0,Times New Roman,10,400,0,0,18,0,0,0)
 
+
+"84",(F,L,0,0,Times New Roman,11,400,0,0,18,0,0,0)
+
+"Black Swamp Pipes & Drums   Rev. Dec 2026  PM MH",(F,R,0,0,Times New Roman,11,400,0,0,18,0,0,0)
+
 TuneTempo,84
 
 

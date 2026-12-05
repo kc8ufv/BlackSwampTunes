@@ -21,14 +21,15 @@ TuneFormat,(1,0,M,L,500,500,500,500,P,0,0)
 
 "MARCH",(Y,R,0,0,Times New Roman,14,400,0,0,18,0,0,0)
 
-"Revised Dec 2026 M. Hart",(F,L,0,0,Times New Roman,10,400,0,0,18,0,0,0)
 
-"Black Swamp Pipes & Drums",(F,R,0,0,Times New Roman,10,400,0,0,18,0,0,0)
+"90",(F,L,0,0,Times New Roman,11,400,0,0,18,0,0,0)
+
+"Black Swamp Pipes & Drums   Rev. Dec 2026  PM MH",(F,R,0,0,Times New Roman,11,400,0,0,18,0,0,0)
 
 TuneTempo,90
 
  
-& sharpf sharpc sharpf sharpc 4_4 
+& sharpf sharpc 4_4 
 ! LA_8 	
 ! gg F_4 	'f E_8 	thrd D_4  	Cr_8 'c Dl_16 	
 ! dbe Er_8 Dl_8 	gg Cr_8 Bl_8 	ag LA_4 	'la dg LA_8 	
@@ -36,21 +37,21 @@ TuneTempo,90
 ! dbe E_2 	ag E_4 	'e LA_8  "Line 2 ---" !t
 
 
-& sharpf sharpc sharpf sharpc 
+& sharpf sharpc 
 ! gg F_4 	'f E_8 	thrd D_4  	Cr_8 'c Dl_16	
 ! dbe Er_8 Dl_8 	gg Cr_8 Bl_8 	ag LA_4 	'la dg LA_8 	
 ! gg B_8 	D_4  gg Dr_8  gg Cl_8 'c D_16 	gg E_8	
 ! C_8 thrd D_4 'd	lgstd D_4 	gg Cr_8 'c Dl_16   !t
 
 
-& sharpf sharpc sharpf sharpc 
+& sharpf sharpc 
 ! dbe E_4 	'e C_8 	gg LA_4 	thrd Dr_8 'd El_16 	
 ! gg F_4 	'f D_8 	eg LA_4 	'la F_8 	
 ! dbhg HG_4 'hg 	E_8 	gg Fr_8 'f  Er_16 Dl_8 	
 ! F_8 dbe E_2  	ag E_4 	 LA_8   !t
 
 
-& sharpf sharpc sharpf sharpc 
+& sharpf sharpc 
 ! gg F_4 	'f E_8 	thrd D_4  	Cr_8 'c Dl_16
 ! dbe Er_8 Dl_8 	gg Cr_8 Bl_8 	ag LA_4 	'la dg LA_8 	
 !  gg B_8 	D_4  gg Dr_8  gg Cl_8 'c D_16 	gg E_8	
