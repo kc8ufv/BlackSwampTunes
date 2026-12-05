@@ -11,9 +11,9 @@ TuneTempo,82
 "MarchTrad.",(Y,L,0,0,Times New Roman,12,700,255,0,18,0,0,0)
 "Traditional",(M,R,0,0,Times New Roman,12,700,255,0,18,0,0,0)
 
-" Issue 2.0 Jan 24",(F,R,0,0,Times,12,600,0,0,34,0,0,0)
+"82",(F,L,0,0,Times New Roman,11,400,0,0,18,0,0,0)
 
-"Black Swamp Pipes and Drums",(F,L,0,0,Times,12,600,0,0,34,0,0,0)
+"Black Swamp Pipes & Drums   Rev. Dec 2026  MH",(F,R,0,0,Times New Roman,11,400,0,0,18,0,0,0)
 
 & sharpf sharpc 6_8 I!''  space
 	gg Cr_16 Dl_16	

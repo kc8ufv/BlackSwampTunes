@@ -1,12 +1,12 @@
 Bagpipe Reader:1.0
 
-MIDINoteMappings,(54,56,58,59,61,63,64,66,68,56,58,60,61,63,65,66,68,70,55,57,59,60,62,64,65,67,69)
+MIDINoteMappings,(55,57,59,60,62,64,65,67,69,57,59,61,62,64,66,67,69,71,56,58,60,61,63,65,66,68,70)
 
-FrequencyMappings,(370,415,466,494,554,622,659,740,831,415,466,523,554,622,699,740,831,932,392,440,494,523,587,659,699,784,880)
+FrequencyMappings,(392,440,494,523,587,659,699,784,880,440,494,554,587,659,740,784,880,988,415,466,523,554,622,699,740,831,932)
 
-InstrumentMappings,(71,71,45,33,1000,60,70)
+InstrumentMappings,(71,71,46,34,1000,60,70)
 
-GracenoteDurations,(20,40,30,50,100,200,800,1200,250,250,250,500,200)
+GracenoteDurations,(50,40,30,50,100,200,800,1200,250,250,250,500,200)
 
 FontSizes,(90,100,100,80,250)
 
@@ -20,7 +20,7 @@ TuneTempo,90
 
 "George Cockburn",(M,R,0,0,Palatino Linotype,12,400,0,0,18,0,0,0)
 
-"Penicuik & District Pipe Band 28 December 2001",(F,R,0,0,Palatino Linotype,12,400,0,0,18,0,0,0)
+"Black Swamp Pipe & Drums Dec 2026",(F,R,0,0,Palatino Linotype,12,400,0,0,18,0,0,0)
 
 & sharpf sharpc  6_8 I!'' LA_8
 ! 	gg F_4 'f tg HGr_8 'hg Fl_16 gg El_8
