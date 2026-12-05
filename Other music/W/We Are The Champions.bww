@@ -1,0 +1,100 @@
+Bagpipe Reader:1.0
+MIDINoteMappings,(55,57,59,60,62,64,65,67,69,57,59,61,62,64,66,67,69,71,56,58,60,61,63,65,66,68,70)
+FrequencyMappings,(392,440,494,523,587,659,699,784,880,440,494,554,587,659,740,784,880,988,415,466,523,554,622,699,740,831,932)
+InstrumentMappings,(71,71,46,34,1000,60,70)
+GracenoteDurations,(20,40,30,50,100,200,800,1200,250,250,250,500,200)
+FontSizes,(90,100,100,80,250)
+TuneFormat,(1,0,M,L,500,500,500,500,P,0,0)
+"We Are The Champions",(T,C,0,0,Arial,20,700,0,0,18,0,0,0)
+"arr G Delanghe",(Y,L,0,0,Arial,12,700,255,0,18,0,0,0)
+"by Freddie Mercury",(M,R,0,0,Arial,12,700,255,0,18,0,0,0)
+TuneTempo,120
+
+& sharpf sharpc
+ 3_4 
+	gg  B_4  	D_4  	E_4   
+! 	  dbe  ^ts E_2 'e   
+! 	E_2 'e ^te  
+! 	  brl  LA_2  	gg  B_4   
+! 	strlg  B_4  	D_4  	E_4   
+! 	  dbe  ^ts E_2 'e   
+! 	E_2 'e ^te  
+! 	  thrd  D_2 'd   		!t
+
+& sharpf sharpc
+	gg  B_4  	D_4  	E_4   
+! 	ag  E_4  	  dbb  B_2   
+! 	strlg  ^ts B_2 'b   
+! 	B_4 ^te 	gg  B_4  	strlg  B_4   
+! 	gg  F_8  	E_4 'e  	D_4   
+! 	  dbe  E_2 'e   
+! 	  dbb  B_2 'b   
+! 	  dbe  E_2 'e   		!t
+
+& sharpf sharpc
+	  thrd  D_4  	F_4  	HG_4   
+! 	  grp  HG_2 'hg   
+! 	  thrd  D_2 'd   
+! 	 gf  HG_2 'hg   
+! 	  thrd  D_4  	F_4  	HG_4   
+! 	  grp  HG_2 'hg   
+! 	  thrd  D_2 'd   
+! 	 gf  HG_2 'hg   
+! 	  thrd  D_4  	F_4  	HG_4   		!t
+
+& sharpf sharpc
+	fg  HG_8  	  grp  HG_4 'hg  	LG_4   
+! 	gg  LA_8  	dg  LA_4  	eg  LA_8  	B_4   
+! 	  dbb  B_2  	strlg  B_4   
+! 	  dbc  C_2  	dg  C_4   
+! 	  thrd  D_2 'd   
+! 	gg  D_4  	strlg  LAr_8  Bl_8  	D_4   		!t
+
+& sharpf sharpc
+	  dbe  E_2  	D_4   
+! 	  dbe  E_2  	D_4   
+! 	  dbe  E_2  	D_4   
+! 	  dbe  E_2 'e   
+! 	 thg  ^ts HA_2 'ha   
+! 	HA_4 ^te 	HG_4  	HA_4   
+! 	gg  F_2  	  thrd  ^ts D_4   
+! 	D_2 ^te 	B_4   		!t
+
+& sharpf sharpc
+	  dbe  E_2  	  dbb  ^ts B_4   
+! 	B_2 'b ^te  
+! 	  dblg  LG_2 'lg   
+! 	  brl  LA_2  	  thrd  D_4   
+! 	  dblg  ^ts LG_2 'lg   
+! 	LG_4 ^te 	LA_4  	B_4   
+! 	  thrd  D_2  	  dbb  ^ts B_4   
+! 	B_4 ^te 	strlg  LA_4  	B_4   		!t
+
+& sharpf sharpc
+	  dbe  ^ts E_2 'e   
+! 	E_2 'e ^te  
+! 	  dbb  ^ts B_2 'b   
+! 	B_2 'b ^te  
+! 	  dbe  E_2 'e   
+! 	  thrd  D_2  	E_4   
+! 	  thrd  D_2 'd   
+! 	  dbc  naturalc C_2 'c   		!t
+
+& sharpf sharpc
+	  dbc  naturalc C_2 'c   
+! 	  dbb  B_2  	naturalc C_4   
+! 	  dbb  B_2 'b   
+! 	  brl  LA_2 'la   
+! 	  dbb  B_2 'b   
+! 	  dblg  LG_2  	naturalc C_4   
+! 	  dbb  B_2 'b   		!t
+
+& sharpf sharpc
+	  dblg  LG_2  	naturalc C_4   
+! 	  dbb  B_2 'b   
+! 	  dblg  LG_2  	naturalc C_4   
+! 	  dbb  B_2 'b   
+! 	  dblg  ^ts LG_2 'lg   
+! 	LG_4 ^te 	gg  F_4  	D_4   
+! 	 gf  HG_2 'hg   		!I
+
