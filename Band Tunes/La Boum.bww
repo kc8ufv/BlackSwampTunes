@@ -28,7 +28,7 @@ TuneTempo,80
 
 
 "LINE 1"
-"Solo on 1st 2 Lines - then FULL BAND on REPEAT",(I,L,0,0,Times New Roman Italic,12,400,0,0,18,0,0,0)
+"Solo on 1st 2 Lines - then FULL BAND starting on the REPEAT",(I,L,0,0,Times New Roman Italic,12,400,0,0,18,0,0,0)
 
 & sharpf sharpc 4_4   I!'' gg LAr_16 'la Bl_32
 ! grp C_4 eg LA_4 thrd  ^ts D_4 Dr_8 ^te Cr_16 Bl_16
