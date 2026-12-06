@@ -1,0 +1,185 @@
+Bagpipe Reader:1.0
+MIDINoteMappings,(55,57,59,60,62,64,65,67,69,57,59,61,62,64,66,67,69,71,56,58,60,61,63,65,66,68,70)
+FrequencyMappings,(392,440,494,523,587,659,699,784,880,440,494,554,587,659,740,784,880,988,415,466,523,554,622,699,740,831,932)
+InstrumentMappings,(71,71,46,34,1000,60,70)
+GracenoteDurations,(50,40,30,50,100,200,800,1200,250,250,250,500,200)
+FontSizes,(100,100,60,100,250)
+TuneFormat,(1,0,M,L,500,500,500,500,P,0,0)
+TuneTempo,70
+
+"Amazing Grace",(T,C,0,0,Times New Roman,18,700,0,0,18,0,0,0)
+"Lament",(Y,L,0,0,Times New Roman,12,700,255,0,18,0,0,0)
+"9/8 ver by Jori Chisolm, Rev by M.Hart 12/2026",(M,R,0,0,Times New Roman,12,700,255,0,18,0,0,0)
+
+"LINE 1"
+& sharpf sharpc 9_8
+!  	gg LA_4  D_8 
+I!''	^ts gstd D_4 'd  D_4 'd ^te	gg Fr_8 'f El_16  Dl_8
+!	^ts dbf F_4 'f F_4 'f  ^te		gg F_4 'f E_8
+!	^ts thrd D_4 'd D_4 'd  ^te	gg B_4 'b
+!	^ts strlg LA_4 'la LA_4 'la ^te		gg LA_4  D_8		!t
+
+"LINE 2"
+& sharpf sharpc
+ 	^ts  gstd D_4 'd D_4 'd	^te		gg Fr_8 'f  El_16  Dl_8
+!	^ts dbf F_4 'f F_4 'f ^te			gg E_4  F_8
+!	^ts dbha HA_4 'ha	HA_4 'ha HA_4 'ha ^te 
+!	^ts strhg HA_4 'ha HA_4 'ha  ^te	F_4  HA_8				!t
+
+"LINE 3"
+& sharpf sharpc
+ 	^ts strhg HA_4 'ha HA_4 'ha ^te	gg Fr_8 'f El_16  Dl_8
+!	^ts dbf F_4 'f F_4 'f ^te			gg F_4 E_8
+!	^ts thrd D_4 'd D_4 'd ^te			gg B_4 'b
+!	^ts strlg LA_4 'la LA_4 'la ^te		gg LA_4  D_8		!t
+
+"LINE 4"
+& sharpf sharpc
+'1 	^ts gstd D_4 'd D_4 'd ^te		gg Fr_8 'f El_16  Dl_8
+!	^ts dbf F_4 'f F_4 'f ^te 		E_4 'e
+!		^ts thrd D_4 'd D_4 'd  D_4 'd ^te  
+!		^ts gstd D_4 'd D_4 'd ^te 	gg LA_4 D_8			_'		''!I				
+
+
+"LINE 5"
+& sharpf sharpc
+	'2	^ts gstd D_4 'd D_4 'd ^te 	gg Fr_8 'f El_16 Dl_8	 
+!		^ts gg F_4 'f F_4 'f ^te  	E_4 'e	
+!		^ts dbe E_4 'e  E_4 'e E_4 'e ^te   
+!		^ts thrd D_4 'd D_4 'd D_4 'd ^te          _'						!I
+
+
+Bagpipe Reader:1.0
+
+MIDINoteMappings,(54,56,58,59,61,63,64,66,68,56,58,60,61,63,65,66,68,70,55,57,59,60,62,64,65,67,69)
+
+FrequencyMappings,(370,415,466,494,554,622,659,740,831,415,466,523,554,622,699,740,831,932,392,440,494,523,587,659,699,784,880)
+
+InstrumentMappings,(71,71,45,33,1000,60,70)
+
+GracenoteDurations,(20,40,30,50,100,200,800,1200,250,250,250,500,200)
+
+FontSizes,(90,100,100,80,250)
+
+TuneFormat,(1,0,M,L,500,500,500,500,P,0,0)
+
+TuneTempo,70
+
+"Amazing Grace SECONDS ",(T,L,0,0,Times New Roman,16,700,0,0,18,0,0,0)
+
+
+"",(Y,C,0,0,Times New Roman,14,400,0,0,18,0,0,0)
+" ",(M,R,0,0,Times New Roman,14,400,0,0,18,0,0,0)
+
+
+& sharpf sharpc 3_4 	gg LAr_8 Dl_8			gg LA_2
+!	gg Dr_8 'd Cl_16  Bl_8		thrd D_2
+!	dbd Dr_8 Cl_8			dbb B_2
+!	eg LG_4 			gg C_2 !t
+
+& sharpf sharpc	gg LAr_8 Dl_8			gg LA_2
+!	gg Dr_8 'd El_16  Fl_8		thrd D_2
+!	gg Cr_8 Dl_8			dbe E_2 
+!	gg Er_8 Dl_8			dbc C_2 !I
+
+& sharpf sharpc	gg Br_8 Cl_8			thrd D_2
+!	gg Dr_8 'd Cl_16  Bl_8		thrd D_4 	E_4
+!	gg F_4				dbhg HG_2
+!	dbhg HG_4 			tg  C_2 !t
+
+& sharpf sharpc	gg LAr_8   Dl_8			dbb B_2
+!	strlg B_4			grp C_2
+!	dbhg HG_4			tg F_2
+!	^tf F_4				eg F_2 !I
+
+Bagpipe Reader:1.0
+
+MIDINoteMappings,(54,56,58,59,61,63,64,66,68,56,58,60,61,63,65,66,68,70,55,57,59,60,62,64,65,67,69)
+
+FrequencyMappings,(370,415,466,494,554,622,659,740,831,415,466,523,554,622,699,740,831,932,392,440,494,523,587,659,699,784,880)
+
+InstrumentMappings,(71,71,45,33,1000,60,70)
+
+GracenoteDurations,(20,40,30,50,100,200,800,1200,250,250,250,500,200)
+
+FontSizes,(90,100,100,80,250)
+
+TuneFormat,(1,0,M,L,500,500,500,500,P,0,0)
+
+TuneTempo,70
+
+"Amazing Grace THIRDS",(T,L,0,0,Times New Roman,16,700,0,0,18,0,0,0)
+
+
+"",(Y,C,0,0,Times New Roman,14,400,0,0,18,0,0,0)
+
+
+"",(M,R,0,0,Times New Roman,14,400,0,0,18,0,0,0)
+
+
+
+& sharpf sharpc 3_4 	gg LAr_8   Dl_8			gg F_2
+!	gg LAr_8 Dl_8			gg LA_2
+!	brl LA_4			dbf F_2
+!	dbhg  HG_4 			tg C_2 !t
+
+& sharpf sharpc	gg LAr_8   Dl_8			gg F_2
+!	gg LAr_8 Dl_8			gg LA_2
+!	gg LAr_8 Bl_8			grp C_2 
+!	D_4				dbe E_2 !I
+
+& sharpf sharpc	gg Dr_8 El_8			gg LG_2
+!	gg LAr_8 Dl_8			gg LA_2
+!	dbd Dr_8 Cl_8			dbb B_2
+!	eg LA_4 			gg E_2 !t
+
+& sharpf sharpc	gg C_4				gg LG_2
+!	gg Dr_8 'd Cl_16 Bl_8		gg LA_4	B_4
+!	gg C_4				gg LA_2
+!	^tla LA_4			brl LA_2 !I
+
+Bagpipe Reader:1.0
+
+MIDINoteMappings,(54,56,58,59,61,63,64,66,68,56,58,60,61,63,65,66,68,70,55,57,59,60,62,64,65,67,69)
+
+FrequencyMappings,(370,415,466,494,554,622,659,740,831,415,466,523,554,622,699,740,831,932,392,440,494,523,587,659,699,784,880)
+
+InstrumentMappings,(71,71,45,33,1000,60,70)
+
+GracenoteDurations,(20,40,30,50,100,200,800,1200,250,250,250,500,200)
+
+FontSizes,(90,100,100,80,250)
+
+TuneFormat,(1,0,M,L,500,500,500,500,P,0,0)
+
+TuneTempo,70
+
+"Amazing Grace FOURTHS",(T,L,0,0,Times New Roman,16,700,0,0,18,0,0,0)
+
+"",(Y,C,0,0,Times New Roman,14,400,0,0,18,0,0,0)
+"",(M,R,0,0,Times New Roman,14,400,0,0,18,0,0,0)
+
+"70",(F,L,0,0,Times New Roman,11,400,0,0,18,0,0,0)
+
+"Black Swamp Pipes & Drums   Rev. Dec 2026  MH",(F,R,0,0,Times New Roman,11,400,0,0,18,0,0,0)
+
+
+& sharpf sharpc 3_4 	gg LAr_8  Dl_8			gstd D_2
+!	gg Fr_8 'f El_16 Dl_8		dbf F_2
+!	gg Fr_8 El_8			thrd D_2
+!	gstd D_4 			gg LA_2 !t
+
+& sharpf sharpc	gg LAr_8  Dl_8			gstd D_2
+!	gg Fr_8 'f El_16 Dl_8		gg F_2
+!	gg Er_8 Fl_8			dbha HA_2 
+!	LG_4				gg LA_2 !I
+
+& sharpf sharpc	gg Fr_8 HAl_8			gg HA_2
+!	 Fr_8 'f El_16 Dl_8		dbf F_2
+!	LA_4				thrd D_2
+!	gg E_4 				gg LA_2 !t
+
+& sharpf sharpc	gg LAr_8 Dl_8			thrd D_2
+!	gg LAr_8 Dl_8			gg LA_2
+!	brl LA_4			thrd D_2
+!	^td D_4			gstd D_2 !I
