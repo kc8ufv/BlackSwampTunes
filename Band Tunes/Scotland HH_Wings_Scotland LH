@@ -1,0 +1,130 @@
+Bagpipe Reader:1.0
+"Scotland the Brave High Hand",(T,L,0,0,Times New Roman,16,700,0,0,18,0,0,0)
+GracenoteDurations,(35,40,30,50,100,200,800,1200,250,250,250,500,200)
+TuneTempo,84
+
+MIDINoteMappings,(55,57,59,60,62,64,65,67,69,57,59,61,62,64,66,67,69,71,56,58,60,61,63,65,66,68,70)
+FrequencyMappings,(392,440,494,523,587,659,699,784,880,440,494,554,587,659,740,784,880,988,415,466,523,554,622,699,740,831,932)
+InstrumentMappings,(71,71,46,34,1000,60,70)
+FontSizes,(90,100,75,80,200)
+TuneFormat,(1,1,F,L,500,500,500,500,P,1,0)
+
+"March",(Y,C,0,0,Times New Roman,14,400,0,0,18,0,0,0)
+"Trad arr by KOMC",(M,R,0,0,Times New Roman,14,400,0,0,18,0,0,0)
+"",(F,R,0,0,Times New Roman,10,400,0,0,18,0,0,0)
+
+& sharpf sharpc 4_4  I! E_8 ! 
+gg LA_4 tar LAr_8 'la Bl_16 	dbc Cr_8 eg LAl_8 	dbc Cr_8 El_8 ! 
+dbha HA_4 strhg HA_4 grp HAr_8 El_8 	dbc Cr_8 eg LAl_8 ! 
+thrd D_4 gg Fr_8 'f Dl_16 	dbc Cr_8 El_8 	dbc Cr_8 eg LAl_8 ! 
+dbb B_4 gg E_4 strla Er_8 'e Fl_16 	gg Er_16 'e Dl_32 Cl_16 'c Bl_32 !t
+
+
+& sharpf sharpc   
+gg LA_4 tar LAr_8 'la Bl_16 	dbc Cr_8 eg LAl_8 	dbc Cr_8 El_8 ! 
+dbha HA_4 strhg HA_4 grp HAr_8 El_8 	dbc Cr_8 eg LAl_8 ! 
+thrd D_4 gg Fr_8 'f Dl_16 	dbc Cr_8 El_8 	dbc Cr_8 eg LAl_8 ! 
+dbb B_4 gg LAr_8 'la Bl_16 strlg LA_4 dbc Cr_8 El_8 !I
+
+
+& sharpf sharpc   
+dbha HA_4 strhg HA_4 grp HAr_8 El_8 	dbc Cr_8 eg LAl_8 ! 
+dbha HA_4 strhg HA_4 grp HAr_8 El_8 	dbc Cr_8 El_8 ! 
+dbha HA_4 strhg HAr_8 'ha HGl_16 F_4 HAr_8 'ha HGl_16 ! 
+Fr_8 HAl_8 	strf HGr_8 Fl_8 	gg Er_8 Dl_8 	gg Cr_8 Bl_8 !t
+
+
+ & sharpf sharpc   
+gg LA_4 tar LAr_8 'la Bl_16 	dbc Cr_8 eg LAl_8 	dbc Cr_8 El_8 ! 
+dbha HA_4 strhg HA_4 grp HAr_8 El_8 	dbc Cr_8 eg LAl_8 ! 
+thrd D_4 gg Fr_8 'f Dl_16 	dbc Cr_8 El_8 	dbc Cr_8 eg LAl_8 ! 
+dbb B_4 gg LAr_8 'la Bl_16 strlg LA_4 dbc Cr_8 El_8 !I
+
+
+Bagpipe Reader:1.0
+"Wings",(T,L,0,0,Times New Roman,16,700,0,0,18,0,0,0)
+GracenoteDurations,(35,40,30,50,100,200,800,1200,250,250,250,500,200)
+TuneTempo,84
+
+MIDINoteMappings,(55,57,59,60,62,64,65,67,69,57,59,61,62,64,66,67,69,71,56,58,60,61,63,65,66,68,70)
+FrequencyMappings,(392,440,494,523,587,659,699,784,880,440,494,554,587,659,740,784,880,988,415,466,523,554,622,699,740,831,932)
+InstrumentMappings,(71,71,46,34,1000,60,70)
+FontSizes,(90,100,75,80,200)
+TuneFormat,(1,1,F,L,500,500,500,500,P,1,0)
+
+"March",(Y,C,0,0,Times New Roman,14,400,0,0,18,0,0,0)
+"",(M,R,0,0,Times New Roman,14,400,0,0,18,0,0,0)
+"",(F,R,0,0,Times New Roman,12,400,0,0,18,0,0,0)
+
+
+
+& sharpf sharpc 4_4 I! 
+!	gg LA_4					tar LAr_8 'la Bl_16				grp C_4					^tc Cr_8 El_8
+!	gg Fr_8 'f El_16			gg Fr_8 HAl_8					hdbe E_4					dbc Cr_8 El_8
+!	gg Fr_8 'f HGl_16			HAr_8 Fl_8					gg Er_16 Cl_8 'c			gg Br_8 strlg LAl_8
+!	gg Br_8 'b Cl_16			gg Dr_8 Cl_8					dbb Br_8 El_8				thrd Dr_8 Bl_8				!t
+
+
+& sharpf sharpc	gg LA_4					tar LAr_8 'la Bl_16				grp C_4					^tc Cr_8 El_8
+!	gg Fr_8 'f El_16			gg Fr_8 HAl_8					hdbe E_4					dbc Cr_8 El_8
+!	gg Fr_8 'f HGl_16			HAr_8 Fl_8					gg Er_16 Cl_8 'c			gg Br_8 'b dg Cl_16
+!	strlg LA_2											brl LA_4					^tla LAr_8 El_8			!I
+
+
+
+
+& sharpf sharpc I!	
+        HA_4				strhg HA_4					grp HAr_8 HGl_8			hdbf Fr_8 El_8
+!	gg Fr_8 'f El_16			gg Fr_8 HAl_8					hdbf Fr_8 El_8				dbc Cr_8 El_8
+!	gg Fr_8 'f HGl_16			HAr_8 Fl_8					gg Er_16 Cl_8 'c			gg Br_8 strlg LAl_8
+!	gg Br_8 'b Cl_16			gg Dr_8 Cl_8					dbb Br_8 El_8				thrd Dr_8 Bl_8				!t
+
+
+& sharpf sharpc	gg LA_4					tar LAr_8 'la Bl_16				grp C_4					^tc Cr_8 El_8
+!	gg Fr_8 'f El_16			gg Fr_8 HAl_8					hdbe E_4					dbc Cr_8 El_8
+!	gg Fr_8 'f HGl_16			HAr_8 Fl_8					gg Er_16 Cl_8 'c			gg Br_8 'b dg Cl_16
+!	strlg LA_2											brl LA_4 'la										!I
+
+
+Bagpipe Reader:1.0
+"Scotland the Brave Low Hand",(T,L,0,0,Times New Roman,16,700,0,0,18,0,0,0)
+GracenoteDurations,(35,40,30,50,100,200,800,1200,250,250,250,500,200)
+TuneTempo,84
+
+MIDINoteMappings,(55,57,59,60,62,64,65,67,69,57,59,61,62,64,66,67,69,71,56,58,60,61,63,65,66,68,70)
+FrequencyMappings,(392,440,494,523,587,659,699,784,880,440,494,554,587,659,740,784,880,988,415,466,523,554,622,699,740,831,932)
+InstrumentMappings,(71,71,46,34,1000,60,70)
+FontSizes,(90,100,75,80,200)
+TuneFormat,(1,1,F,L,500,500,500,500,P,1,0)
+
+r
+"March",(Y,C,0,0,Times New Roman,14,400,0,0,18,0,0,0)
+",(M,R,0,0,Times New Roman,14,400,0,0,18,0,0,0)
+"",(F,R,0,0,Times New Roman,10,400,0,0,18,0,0,0)
+
+& sharpf sharpc 4_4 I! E_8 ! 
+gg LA_4 tar LAr_8 'la Bl_16 	dbc Cr_8 eg LAl_8 	dbc Cr_8 El_8 ! 
+dbha HA_4 strhg HA_4 grp HAr_8 El_8 	dbc Cr_8 eg LAl_8 ! 
+thrd D_4 gg Fr_8 'f Dl_16 	dbc Cr_8 El_8 	dbc Cr_8 eg LAl_8 ! 
+dbb B_4 gg E_4 strla Er_8 'e Fl_16 	gg Er_16 'e Dl_32 Cl_16 'c Bl_32 !t
+
+
+& sharpf sharpc   
+gg LA_4 tar LAr_8 'la Bl_16 	dbc Cr_8 eg LAl_8 	dbc Cr_8 El_8 ! 
+dbha HA_4 strhg HA_4 grp HAr_8 El_8 	dbc Cr_8 eg LAl_8 ! 
+thrd D_4 gg Fr_8 'f Dl_16 	dbc Cr_8 El_8 	dbc Cr_8 eg LAl_8 ! 
+dbb B_4 gg LAr_8 'la Bl_16 strlg LA_4 dbc Cr_8 El_8 !I
+
+
+& sharpf sharpc   
+dbha HA_4 strhg HA_4 grp HAr_8 El_8 	dbc Cr_8 eg LAl_8 ! 
+dbha HA_4 strhg HA_4 grp HAr_8 El_8 	dbc Cr_8 El_8 ! 
+thrd D_4 gg Fr_8 'f Dl_16 	dbc Cr_8 El_8 	dbc Cr_8 eg LAl_8 ! 
+dbb B_4 gg E_4 strla Er_8 'e Fl_16 	gg Er_16 'e Dl_32 Cl_16 'c Bl_32 !t
+
+
+ & sharpf sharpc   
+gg LA_4 tar LAr_8 'la Bl_16 	dbc Cr_8 eg LAl_8 	dbc Cr_8 El_8 ! 
+dbha HA_4 strhg HA_4 grp HAr_8 El_8 	dbc Cr_8 eg LAl_8 ! 
+thrd D_4 gg Fr_8 'f Dl_16 	dbc Cr_8 El_8 	dbc Cr_8 eg LAl_8 ! 
+dbb B_4 gg LAr_8 'la Bl_16 strlg LA_2 !I

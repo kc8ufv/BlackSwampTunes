@@ -70,27 +70,48 @@ TuneTempo,90
 
 
 & sharpf sharpc 4_4
+
 I!	E_8
 !	LA_4	tar LAr_8 'la Bl_16	grp LA_4 'la	 C_8
+
 !	gg Dr_8 'd Cl_16	 gg Dr_8 Fl_8	hdbc C_4		LAr_8 Cl_8
+
 !	gg Dr_8 'd El_16	Fr_8 Dl_8		Cr_16 LAl_8 'la	Dr_8 Cl_8
+
 !	LGr_8 'lg LAl_16	dbb Br_8 LAl_8 ^ts LG_4 LG_8 ^te		B_8 !t
 
-& sharpf sharpc 
-!	LA_4	tar LAr_8 'la Bl_16	grp LA_4 'la	 C_8
-!	gg Dr_8 'd Cl_16	 gg Dr_8 Fl_8	hdbc C_4		LAr_8 Cl_8
-!	gg Dr_8 'd El_16	Fr_8 Dl_8		Cr_16 LAl_8 'la	Dr_8 Cl_8
-!	gg C_2	gg C_4 'c	!I
+
 
 & sharpf sharpc 
+
+!	LA_4	tar LAr_8 'la Bl_16	grp LA_4 'la	 C_8
+
+!	gg Dr_8 'd Cl_16	 gg Dr_8 Fl_8	hdbc C_4		LAr_8 Cl_8
+
+!	gg Dr_8 'd El_16	Fr_8 Dl_8		Cr_16 LAl_8 'la	Dr_8 Cl_8
+
+!	gg C_2	gg C_4 'c	!I
+
+
+
+& sharpf sharpc
+
 I!	E_8
 !	F_4	gg F_4	grp Fr_8 El_8	gg Dr_8 Cl_8	
+
 !	Dr_8 'd Cl_16	gg Dr_8 Fl_8	Dr_8 Cl_8	LAr_8 Cl_8
+
 !	gg Dr_8 'd El_16	 Fr_8 Dl_8 	eg Cr_16 dg LAl_8 'la	Dr_8 Cl_8
-!	LGr_8 'lg LAl_16	dbb Br_8 LAl_8	^ts LG_4 LG_8 ^te	B_8
+!	LGr_8 'lg LAl_16	dbb Br_8 LAl_8	^ts LG_4 LG_8 ^te	B_8 
 !t
+
+
 & sharpf sharpc 
+
 !	LA_4	tar LAr_8 'la Bl_16	grp LA_4 'la	 C_8
+
 !	gg Dr_8 'd Cl_16	 gg Dr_8 Fl_8	hdbc C_4		LAr_8 Cl_8
+
 !	gg Dr_8 'd El_16	Fr_8 Dl_8		Cr_16 LAl_8 'la	Dr_8 Cl_8
+
 !	gg C_2	gg C_4 'c	!I

@@ -1,0 +1,52 @@
+
+Bagpipe Reader:1.0
+MIDINoteMappings,(55,57,59,60,62,64,65,67,69,57,59,61,62,64,66,67,69,71,56,58,60,61,63,65,66,68,70)
+FrequencyMappings,(392,440,494,523,587,659,699,784,880,440,494,554,587,659,740,784,880,988,415,466,523,554,622,699,740,831,932)
+InstrumentMappings,(71,71,46,34,1000,60,70)
+GracenoteDurations,(50,40,30,50,100,200,800,1200,250,250,250,500,200)
+FontSizes,(100,100,88,100,250)
+TuneFormat,(1,0,F,C,500,500,500,500,L,1,0)
+TuneTempo,130
+
+"CAJUN GRACE",(T,C,0,0,Times New Roman,24,700,0,0,18,0,0,0)
+" ",(Y,L,0,0,Times New Roman,12,700,255,0,18,0,0,0)
+"PM M. Hart",(M,R,0,0,Times New Roman,12,700,255,0,18,0,0,0)
+
+"130",(F,L,0,0,Times New Roman,11,400,0,0,18,0,0,0)
+
+"Black Swamp Pipes & Drums   Rev. Dec 2026  MH",(F,R,0,0,Times New Roman,11,400,0,0,18,0,0,0)
+
+
+"LINE 1"
+& sharpf sharpc 4_4
+I!''	gg LAr_8  'la  Dl_16
+!	gstd D_4  gg D_4 gg D_4	gg Fr_8 Er_16  Dl_16
+!	gg F_4 gg F_4 gg F_4		gg Fr_8 'f El_16
+!	thrd D_4 gg D_4 gg D_4		gg Dr_8 'd Bl_16
+!	strlg LA_4 gg LA_4 gg LA_4			gg LAr_8 'la  Dl_16		!t
+
+
+"LINE 2"
+& sharpf sharpc 
+ 	gstd D_4 gg D_4 gg D_4			gg Fr_8 Er_16  Dl_16
+!	hdbf F_4	gg F_4 gg F_4			gg Er_8 'e Fl_16
+!	dbha HA_4  gg   HA_4  gg  HA_4  gg  HA_4	  
+!	strhg HA_4  gg HA_4 gg HA_4		Fr_8 'f HAl_16				!t
+
+
+"LINE 3"
+& sharpf sharpc
+ 	strhg HA_4 gg HA_4 gg HA_4		gg Fr_8 Er_16  Dl_16
+!	gg F_4 gg F_4 gg F_4			gg Fr_8 'f El_16
+!	thrd D_4 gg D_4 gg D_4			gg Dr_8 'd Bl_16
+!	strlg LA_4 gg LA_4 gg LA_4		gg LAr_8 'la  Dl_16		!t
+
+
+"LINE 4"
+& sharpf sharpc
+ 	gstd D_4 gg D_4 gg D_4			gg Fr_8 Er_16  Dl_16
+!	gg F_4  gg F_4 gg F_4			gg E_4
+!	thrd D_4 gg D_4  gg D_4 gg D_4 
+!	'1  ^ts gg D_2  D_4 ^te  _'
+!    	'2 ^ts gg D_2 D_2 ^te     _'
+''!I
