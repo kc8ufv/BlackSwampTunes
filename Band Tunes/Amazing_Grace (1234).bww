@@ -73,22 +73,22 @@ TuneTempo,70
 
 
 & sharpf sharpc 3_4 	gg LAr_8 Dl_8			gg LA_2
-!	gg Dr_8 'd Cl_16  Bl_8		thrd D_2
+!	thrd Dr_8 'd Cl_16  Bl_8		thrd D_2
 !	dbd Dr_8 Cl_8			dbb B_2
 !	eg LG_4 			gg C_2 !t
 
 & sharpf sharpc	gg LAr_8 Dl_8			gg LA_2
-!	gg Dr_8 'd El_16  Fl_8		thrd D_2
+!	thrd Dr_8 'd El_16  Fl_8		thrd D_2
 !	gg Cr_8 Dl_8			dbe E_2 
-!	gg Er_8 Dl_8			dbc C_2 !I
+!	Er_8 Dl_8			dbc C_2 !I
 
 & sharpf sharpc	gg Br_8 Cl_8			thrd D_2
 !	gg Dr_8 'd Cl_16  Bl_8		thrd D_4 	E_4
-!	gg F_4				dbhg HG_2
-!	dbhg HG_4 			tg  C_2 !t
+!	gg F_2				dbhg HG_4
+!	^ts tg  C_2   C_4 ^te   !t
 
 & sharpf sharpc	gg LAr_8   Dl_8			dbb B_2
-!	strlg B_4			grp C_2
+!	B_4			grp C_2
 !	dbhg HG_4			tg F_2
 !	^tf F_4				eg F_2 !I
 
